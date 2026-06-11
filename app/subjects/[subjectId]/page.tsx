@@ -42,8 +42,7 @@ export default function CoursePage() {
   const { isAuthenticated: isLoggedIn, authLoading, user } = useAuthStore();
   const [showLoginModal, setShowLoginModal] = useState(false);
   const [isChatOpen, setIsChatOpen] = useState(false);
-
-  const isLocked = currentLesson ? (!currentLesson.isPreview && !user?.isPro) : false;
+  const isLocked = false;
 
   // AI Intelligence Hub state
   const [aiContent, setAiContent] = useState<{ type: 'summary' | 'application' | 'interview', text: string } | null>(null);

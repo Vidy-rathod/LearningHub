@@ -38,7 +38,7 @@ export default function HomePage() {
           ) : !isAuthenticated ? (
             <>
               <h1 className="hero-title animate-in fade-in slide-in-from-bottom-8 duration-1000 fill-mode-both">
-                Welcome to <span>PathToPro</span>
+                Welcome to <span>LearningHub</span>
               </h1>
 
               <p className="hero-subtitle animate-in fade-in slide-in-from-bottom-6 duration-1000 delay-300 fill-mode-both">
@@ -103,7 +103,7 @@ export default function HomePage() {
         {/* Section label */}
         <div className="animate-in fade-in slide-in-from-bottom-8 duration-700 delay-700 fill-mode-both" style={{ textAlign: "center", marginBottom: "48px" }}>
           <p style={{ fontSize: "12px", fontWeight: 700, color: "#2563eb", letterSpacing: "0.1em", marginBottom: "10px" }}>
-            WHY PATHTOPRO
+            WHY LEARNINGHUB
           </p>
           <h2 style={{ fontSize: "32px", fontWeight: 800, color: "#0f172a", marginBottom: "12px" }}>
             Everything you need to level up

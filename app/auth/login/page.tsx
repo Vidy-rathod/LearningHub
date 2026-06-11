@@ -184,9 +184,9 @@ export default function UnifiedAuthPage() {
                             </button>
                         </div>
                         <div className="overlay-panel overlay-right">
-                            <h1 className="text-3xl font-bold mb-4">Welcome to PathToPro!</h1>
+                            <h1 className="text-3xl font-bold mb-4">Welcome to LearningHub!</h1>
                             <p className="text-sm font-light leading-relaxed tracking-wide mb-8">
-                                Start your journey to becoming a pro. Learn, practice, and grow with PathToPro.
+                                Start your journey to becoming a pro. Learn, practice, and grow with LearningHub.
                             </p>
                             <button
                                 className="auth-btn ghost"

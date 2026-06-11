@@ -24,11 +24,11 @@ export default function Navbar() {
                         <Link href="/" className="flex items-center gap-2">
                             <img
                                 src="https://static.thenounproject.com/png/2645458-200.png"
-                                alt="PathToPro Logo"
+                                alt="LearningHub Logo"
                                 className="h-10 w-10 object-contain"
                             />
                             <span className="font-bold text-xl tracking-tighter text-gray-900">
-                                <Typewriter text="PathToPro" speed={150} showCursor={false} />
+                                <Typewriter text="LearningHub" speed={150} showCursor={false} />
                             </span>
                         </Link>
                     </div>

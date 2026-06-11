@@ -13,7 +13,7 @@ export default function PrivacyPolicyPage() {
         },
         {
             title: "2. How We Use Your Information",
-            content: "We use the information we collect to operate, maintain, and improve the PathToPro platform. This includes processing transactions, personalizing your educational experience, tracking course progress, and communicating with you about updates and support."
+            content: "We use the information we collect to operate, maintain, and improve the LearningHub platform. This includes processing transactions, personalizing your educational experience, tracking course progress, and communicating with you about updates and support."
         },
         {
             title: "3. Information Sharing and Disclosure",
@@ -25,7 +25,7 @@ export default function PrivacyPolicyPage() {
         },
         {
             title: "5. Cookies and Tracking Technologies",
-            content: "PathToPro uses cookies and similar tracking technologies to track the activity on our platform and store certain information. You can instruct your browser to refuse all cookies or to indicate when a cookie is being sent."
+            content: "LearningHub uses cookies and similar tracking technologies to track the activity on our platform and store certain information. You can instruct your browser to refuse all cookies or to indicate when a cookie is being sent."
         },
         {
             title: "6. Your Data Rights",
@@ -53,7 +53,7 @@ export default function PrivacyPolicyPage() {
 
                 <div className="px-8 py-12 sm:px-16 text-gray-700 leading-relaxed">
                     <p className="mb-10 text-lg">
-                        At PathToPro, we take your privacy seriously. This Privacy Policy outlines how we collect, use, and manage your personal data when you interact with our educational platform.
+                        At LearningHub, we take your privacy seriously. This Privacy Policy outlines how we collect, use, and manage your personal data when you interact with our educational platform.
                     </p>
 
                     <div className="space-y-10">
@@ -68,7 +68,7 @@ export default function PrivacyPolicyPage() {
                     <div className="mt-16 pt-8 border-t border-gray-100">
                         <h2 className="text-xl font-bold text-black mb-3">7. Contact Us</h2>
                         <p className="text-gray-600 text-[15px]">
-                            If you have any questions or concerns regarding this Privacy Policy or your data, please contact our privacy team at <a href="mailto:privacy@pathtopro.com" className="text-black font-semibold hover:underline">privacy@pathtopro.com</a>.
+                            If you have any questions or concerns regarding this Privacy Policy or your data, please contact our privacy team at <a href="mailto:vidyarathod0057@gmail.com" className="text-black font-semibold hover:underline">vidyarathod0057@gmail.com</a>.
                         </p>
                     </div>
                 </div>

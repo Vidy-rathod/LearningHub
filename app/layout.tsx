@@ -10,7 +10,7 @@ import AuthInitializer from '@/components/AuthInitializer';
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  title: 'PathToPro',
+  title: "LearningHub",
   description: 'Learning Management System',
 };
 

@@ -35,7 +35,7 @@ export default function MarkCompleteButton({
 
         try {
             const apiBase =
-                process.env.NEXT_PUBLIC_API_URL || "https://pathtopro-backend.onrender.com";
+                process.env.NEXT_PUBLIC_API_URL || "https://learninghub-backend.onrender.com";
             const res = await fetch(`${apiBase}/api/progress/complete`, {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },

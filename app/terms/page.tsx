@@ -9,7 +9,7 @@ export default function TermsPage() {
     const sections = [
         {
             title: "1. Acceptance of Terms",
-            content: "By accessing and using PathToPro, you agree to be bound by these Terms of Service. If you do not agree to all the terms and conditions in this agreement, you may not access the platform or use any of its services."
+            content: "By accessing and using LearningHub, you agree to be bound by these Terms of Service. If you do not agree to all the terms and conditions in this agreement, you may not access the platform or use any of its services."
         },
         {
             title: "2. User Accounts and Registration",
@@ -17,7 +17,7 @@ export default function TermsPage() {
         },
         {
             title: "3. Educational Content and Licensing",
-            content: "All courses, materials, videos, and texts available on PathToPro are the intellectual property of PathToPro or its content creators. You are granted a limited, personal, non-exclusive, non-transferable license to access and view the content for personal educational purposes."
+            content: "All courses, materials, videos, and texts available on LearningHub are the intellectual property of LearningHub or its content creators. You are granted a limited, personal, non-exclusive, non-transferable license to access and view the content for personal educational purposes."
         },
         {
             title: "4. User Conduct guidelines",
@@ -25,11 +25,11 @@ export default function TermsPage() {
         },
         {
             title: "5. Refunds and Payments",
-            content: "Payments made for premium courses are generally non-refundable unless specified otherwise under a specific course's money-back guarantee policy. PathToPro reserves the right to modify pricing at any time."
+            content: "Payments made for premium courses are generally non-refundable unless specified otherwise under a specific course's money-back guarantee policy. LearningHub reserves the right to modify pricing at any time."
         },
         {
             title: "6. Limitation of Liability",
-            content: "PathToPro and its affiliates shall not be liable for any indirect, incidental, special, consequential, or punitive damages resulting from your access to or use of, or inability to access or use, the services."
+            content: "LearningHub and its affiliates shall not be liable for any indirect, incidental, special, consequential, or punitive damages resulting from your access to or use of, or inability to access or use, the services."
         }
     ];
 
@@ -53,7 +53,7 @@ export default function TermsPage() {
 
                 <div className="px-8 py-12 sm:px-16 text-gray-700 leading-relaxed">
                     <p className="mb-10 text-lg">
-                        Welcome to PathToPro. These Terms of Service ("Terms") govern your access to and use of the PathToPro website, services, and educational platform. Please read them carefully.
+                        Welcome to LearningHub. These Terms of Service ("Terms") govern your access to and use of the LearningHub website, services, and educational platform. Please read them carefully.
                     </p>
 
                     <div className="space-y-10">
@@ -68,7 +68,7 @@ export default function TermsPage() {
                     <div className="mt-16 pt-8 border-t border-gray-100">
                         <h2 className="text-xl font-bold text-black mb-3">7. Contact Us</h2>
                         <p className="text-gray-600 text-[15px]">
-                            If you have any questions about these Terms, please contact us at <a href="mailto:support@pathtopro.com" className="text-black font-semibold hover:underline">support@pathtopro.com</a>.
+                            If you have any questions about these Terms, please contact us at <a href="mailto:vidyarathod0057@gmail.com" className="text-black font-semibold hover:underline">vidyarathod0057@gmail.com</a>.
                         </p>
                     </div>
                 </div>

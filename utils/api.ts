@@ -1,11 +1,11 @@
 /**
- * API Utilities for PathToPro
+ * API Utilities for LearningHub
  * Centralizes backend URL normalization and endpoints
  */
 
 const getApiBaseUrl = () => {
     // Priority: Env variable or default production backend
-    const rawUrl = process.env.NEXT_PUBLIC_API_URL || "https://pathtopro-backend.onrender.com";
+    const rawUrl = process.env.NEXT_PUBLIC_API_URL || "https://learninghub-backend.onrender.com";
 
     // Remove trailing slash if present
     const cleanUrl = rawUrl.endsWith("/") ? rawUrl.slice(0, -1) : rawUrl;

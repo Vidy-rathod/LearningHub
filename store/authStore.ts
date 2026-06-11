@@ -90,7 +90,7 @@ export const useAuthStore = create<AuthState>()(
                         set({ authLoading: true });
                     }
 
-                    const rawUrl = process.env.NEXT_PUBLIC_API_URL || 'https://pathtopro-backend.onrender.com/api';
+                    const rawUrl = process.env.NEXT_PUBLIC_API_URL || 'https://learninghub-backend.onrender.com/api';
                     const cleanUrl = rawUrl.endsWith('/') ? rawUrl.slice(0, -1) : rawUrl;
                     const apiBase = cleanUrl.endsWith('/api') ? cleanUrl : `${cleanUrl}/api`;
 

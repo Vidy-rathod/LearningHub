@@ -93,7 +93,7 @@ export default function ProfilePage() {
             <div className={`flex flex-col md:flex-row md:items-center justify-between gap-4 mb-10 ${CSS_ANIMATION}`} style={{ animationDelay: '100ms' }}>
                 <div>
                     <h1 className="text-4xl font-extrabold text-black tracking-tight">Your Dashboard</h1>
-                    <p className="text-gray-500 mt-2 text-lg">Manage your account, track progress, and achieve your goals.</p>
+                    <p className="text-gray-500 mt-2 text-lg">Track your learning journey and master industry-ready skills..</p>
                 </div>
                 <div className="flex gap-3">
                     <Button variant="outline" className="border-gray-200 hover:bg-gray-50 text-black">
@@ -120,18 +120,28 @@ export default function ProfilePage() {
                                     <Camera className="text-white h-8 w-8" />
                                 </div>
                             </div>
-                            <h2 className="text-2xl font-bold text-black">{user?.name || 'Virendra Singh'}</h2>
-                            <p className="text-gray-500 text-sm mt-1">{user?.email || 'developer@example.com'}</p>
+                            <h2 className="text-2xl font-bold text-black">{user?.name || 'Vidya Rathod'}</h2>
+                            <p className="text-gray-500 text-sm mt-1">{user?.email || 'vidyarathod0057@gmail.com'}</p>
 
-                            <p className="text-sm text-gray-700 mt-4 leading-relaxed font-medium">Aspiring Full-Stack Developer. Passionate about building seamless user experiences.</p>
+                            <p className="text-sm text-gray-700 mt-4 leading-relaxed font-medium">Aspiring Full-Stack Developer and AI Enthusiast. Passionate about building innovative learning platforms and real-world applications.</p>
 
                             <div className="flex justify-center gap-3 mt-6">
-                                <Button variant="outline" size="sm" className="rounded-full w-10 h-10 p-0 border-gray-200 hover:bg-gray-100">
-                                    <Github className="h-4 w-4 text-black" />
+                                <Button
+                                    variant="outline"
+                                    size="sm"
+                                    className="rounded-full w-10 h-10 p-0 border-gray-200 hover:bg-gray-100"
+                                    onClick={() => window.open("https://www.linkedin.com/in/vidyashree-rathod", "_blank")}
+                               >
+                                   <Linkedin className="h-4 w-4 text-black" />
                                 </Button>
-                                <Button variant="outline" size="sm" className="rounded-full w-10 h-10 p-0 border-gray-200 hover:bg-gray-100">
-                                    <Linkedin className="h-4 w-4 text-black" />
-                                </Button>
+                                <Button
+  variant="outline"
+  size="sm"
+  className="rounded-full w-10 h-10 p-0 border-gray-200 hover:bg-gray-100"
+  onClick={() => window.open("https://github.com/Vidy-rathod", "_blank")}
+>
+  <Github className="h-4 w-4 text-black" />
+</Button>
                             </div>
                         </CardContent>
                     </Card>
@@ -205,7 +215,7 @@ export default function ProfilePage() {
                         <CardContent className="p-8 sm:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
                             <div>
                                 <h2 className="text-3xl font-bold mb-2">Keep up the momentum!</h2>
-                                <p className="text-gray-400 max-w-lg leading-relaxed">You left off at <span className="text-white font-semibold">"Advanced Design Patterns in Next.js"</span>. You're 80% through this module.</p>
+                                <p className="text-gray-400 max-w-lg leading-relaxed">You left off at <span className="text-white font-semibold">"AI & Full Stack Learning Path"</span>. You're 80% through this module.</p>
                             </div>
                             <Button className="shrink-0 bg-white text-black hover:bg-gray-200 font-bold py-6 px-8 rounded-xl shadow-md" onClick={() => router.push('/subjects')}>
                                 Continue Learning <ChevronRight className="ml-2 w-5 h-5" />

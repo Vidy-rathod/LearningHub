@@ -17,19 +17,19 @@ export default function ConnectPage() {
     const links = [
         {
             name: "LinkedIn",
-            url: "https://www.linkedin.com/in/virendra-singh0066",
+            url: "https://www.linkedin.com/in/vidyashree-rathod",
             icon: <Linkedin size={32} strokeWidth={1.5} />,
             description: "Connect with me professionally.",
         },
         {
             name: "GitHub",
-            url: "https://github.com/VirendraSingh1212",
+            url: "https://github.com/Vidy-rathod",
             icon: <Github size={32} strokeWidth={1.5} />,
             description: "Check out my open-source projects.",
         },
         {
             name: "M A I L",
-            url: "mailto:singhvirendra2259@gmail.com",
+            url: "mailto:vidyarathod0057@gmail.com",
             icon: <Mail size={32} strokeWidth={1.5} />,
             description: "Send me an email directly.",
         }

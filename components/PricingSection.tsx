@@ -94,8 +94,13 @@ const FAQItem = ({ question, answer }: { question: string; answer: string }) => 
 export default function PricingSection() {
     const router = useRouter();
     const handlePayment = (planName: string) => {
-        alert(`Initializing Razorpay for ${planName}... (Wait for build!)`);
-    };
+    if (planName === "Free") {
+        router.push("/subjects");
+        return;
+    }
+
+    alert(`Initializing Razorpay for ${planName}...`);
+};
 
     return (
         <section className="pt-12 pb-24 px-6 max-w-7xl mx-auto overflow-hidden">
@@ -192,7 +197,7 @@ export default function PricingSection() {
             <div className="max-w-3xl mx-auto mb-32">
                 <div className="text-center mb-16">
                     <h3 className="text-3xl font-black text-black mb-4 tracking-tight">Frequently Asked Questions</h3>
-                    <p className="text-zinc-500 font-semibold">Everything you need to know about the PathToPro membership.</p>
+                    <p className="text-zinc-500 font-semibold">Everything you need to know about the LearningHub membership.</p>
                 </div>
                 <div className="space-y-4">
                     <FAQItem

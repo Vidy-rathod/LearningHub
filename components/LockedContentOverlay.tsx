@@ -27,7 +27,7 @@ export default function LockedContentOverlay() {
                 </h2>
 
                 <p className="text-blue-100/70 font-medium mb-10 leading-relaxed text-sm">
-                    Join PathToPro Career Master to unlock this lesson and 50+ hours of advanced engineering content.
+                    Join LearningHub Career Master to unlock this lesson and 50+ hours of advanced engineering content.
                 </p>
 
                 <button

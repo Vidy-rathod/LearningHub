@@ -261,8 +261,8 @@ function SubjectsContent() {
   if (loading || authLoading) {
     return (
       <div className="auth-welcome">
-        <div className="auth-logo">Path<span>To</span>Pro</div>
-        <div className="auth-title">Welcome to PathToPro</div>
+        <div className="auth-logo">Learning<span>Hub</span></div>
+        <div className="auth-title">Welcome to LearningHub</div>
         <div className="auth-subtitle">{loading ? LOADING_MESSAGES[loadingMsgIndex] : "Verifying session..."}</div>
         <div className="spinner" />
       </div>
@@ -272,7 +272,7 @@ function SubjectsContent() {
   if (error) {
     return (
       <div className="auth-welcome">
-        <div className="auth-logo">Path<span>To</span>Pro</div>
+        <div className="auth-logo">Learning<span>Hub</span></div>
         <div style={{ textAlign: "center", padding: "32px", maxWidth: 450 }}>
           <h2 style={{ fontSize: "22px", fontWeight: 700, color: "#dc2626", marginBottom: 8 }}>Error Loading Subjects</h2>
           <p style={{ color: "#6b7280", marginBottom: 16, lineHeight: 1.6 }}>{error}</p>
@@ -328,7 +328,7 @@ function SubjectsContent() {
               <BookOpen size={20} strokeWidth={2.5} />
             </div>
             <div style={{ fontSize: "22px", fontWeight: 800, color: "#ffffff", letterSpacing: "-0.02em" }}>
-              <Typewriter text="PathToPro" speed={150} showCursor={false} />
+              <Typewriter text="LearningHub" speed={150} showCursor={false} />
             </div>
           </div>
         </div>
@@ -619,8 +619,8 @@ export default function SubjectsPage() {
   return (
     <Suspense fallback={
       <div className="auth-welcome">
-        <div className="auth-logo">Path<span>To</span>Pro</div>
-        <div className="auth-title">Welcome to PathToPro</div>
+        <div className="auth-logo">Learning<span>Hub</span></div>
+        <div className="auth-title">Welcome to LearningHub</div>
         <div className="auth-subtitle">Initializing your dashboard...</div>
         <div className="spinner" />
       </div>

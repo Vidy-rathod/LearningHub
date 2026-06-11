@@ -47,10 +47,10 @@ export default function AboutPage() {
                         </div>
                     </div>
                     <h1 className="text-4xl sm:text-6xl font-extrabold text-white mb-6 tracking-tight relative z-10">
-                        About PathToPro
+                        About LearningHub
                     </h1>
                     <p className="text-gray-400 max-w-2xl mx-auto text-lg sm:text-xl leading-relaxed relative z-10">
-                        PathToPro is a minimalist, premium learning platform dedicated to transforming aspiring developers into seasoned professionals through high-quality, practical coursework.
+                        LearningHub is a minimalist, premium learning platform dedicated to transforming aspiring developers into seasoned professionals through high-quality, practical coursework.
                     </p>
                 </div>
 

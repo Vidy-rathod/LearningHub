@@ -305,7 +305,7 @@ export default function LMSChatbot() {
                       {m.sender === "bot" ? (
                         <>
                           <Bot size={12} className="text-gray-500" />
-                          <span className="text-[10px] font-bold uppercase tracking-tighter text-gray-500">PathToPro AI</span>
+                          <span className="text-[10px] font-bold uppercase tracking-tighter text-gray-500">LearningHub AI</span>
                         </>
                       ) : (
                         <>
